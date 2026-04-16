@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabrik Xizmati - Professional Audio Tabriklar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <i class="fas fa-gift"></i>
+                    <span>Tabrik</span>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Bosh Sahifa</a></li>
+                    <li><a href="#services">Xizmatlar</a></li>
+                    <li><a href="#about">Biz Haqimizda</a></li>
+                    <li><a href="#order">Hozir Boshlang</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <button class="btn-secondary" onclick="openModal('login')">Kirish</button>
+                    <button class="btn-primary" onclick="openModal('register')">Ro'yxatdan O'tish</button>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">Seviklilaringizni</span>
+                        <span class="title-line">Xursand Qiling</span>
+                    </h1>
+                    <p class="hero-description">
+                        Professional audio tabriklar bilan har bir lahzani unutilmas qiling. 
+                        Sifatli ovoz, musiqiy fon va individual yondashuv.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#order" class="btn-large btn-primary">
+                            <i class="fas fa-rocket"></i>
+                            Buyurtma Berish
+                        </a>
+                        <a href="#services" class="btn-large btn-outline">
+                            <i class="fas fa-list"></i>
+                            Xizmatlar
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h3>500+</h3>
+                                <p>Baxtli Mijozlar</p>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-microphone"></i>
+                            <div>
+                                <h3>1000+</h3>
+                                <p>Tabriklar</p>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-star"></i>
+                            <div>
+                                <h3>5.0</h3>
+                                <p>Reyting</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <i class="fas fa-heart pulse-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Bizning Xizmatlar</h2>
+                <p class="section-subtitle">Har qanday voqea uchun maxsus tabriklar</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <h3>Ota-onalarga Tabrik</h3>
+                    <p>Ota-onalaringizga mehr va hurmat to'la tabriklar</p>
+                    <div class="service-price">40,000 so'm</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>Tug'ilgan Kun Tabriklari</h3>
+                    <p>Tug'ilgan kuningizni maxsus qiling</p>
+                    <div class="service-price">40,000 so'm</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-dove"></i>
+                    </div>
+                    <h3>Sog'inchnomalar</h3>
+                    <p>Yiroqdagilarga sog'inch va muhabbat</p>
+                    <div class="service-price">40,000 so'm</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Sevgi Izhorlari</h3>
+                    <p>Sevimli insoningizga his-tuyg'ularingizni bildiring</p>
+                    <div class="service-price">40,000 so'm</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hands-praying"></i>
+                    </div>
+                    <h3>Uzrnomalar</h3>
+                    <p>Samimiy uzr so'rash va munosabatlarni tiklash</p>
+                    <div class="service-price">40,000 so'm</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart-pulse"></i>
+                    </div>
+                    <h3>Dil Izhorlari</h3>
+                    <p>Qalbdan keladigan samimiy so'zlar</p>
+                    <div class="service-price">40,000 so'm</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Biz Haqimizda</h2>
+                    <p class="about-description">
+                        Biz - professional tabrik xizmati ko'rsatuvchi jamoa. Har bir tabrikning 
+                        o'ziga xos va unutilmas bo'lishiga e'tibor qaratamiz.
+                    </p>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-microphone-alt"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Professional Audio</h4>
+                                <p>Sifatli yozuv va musiqiy fon</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Tez Tayyorlash</h4>
+                                <p>Buyurtmani tez va sifatli bajarish</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-user-check"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Individual Yondashuv</h4>
+                                <p>Har bir mijoz uchun maxsus</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>24/7 Yordam</h4>
+                                <p>Har doim aloqada</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-contact">
+                    <div class="contact-card">
+                        <h3>Bog'lanish Ma'lumotlari</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span>Telefon</span>
+                                <a href="tel:+998505020840">+998 50 502 08 40</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-telegram"></i>
+                            <div>
+                                <span>Telegram</span>
+                                <a href="https://t.me/Muhiddinovna0840" target="_blank">@Muhiddinovna0840</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <span>Ish vaqti</span>
+                                <p>24/7 onlayn yordam</p>
+                            </div>
+                        </div>
+                        <div class="price-highlight">
+                            <i class="fas fa-tag"></i>
+                            <div>
+                                <span>Xizmat narxi</span>
+                                <h4>40,000 so'm</h4>
+                                <p>har bir tabrik uchun</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="order" id="order">
+        <div class="container">
+            <div class="order-content">
+                <h2 class="section-title">Hozroq Buyurtma Bering</h2>
+                <p class="section-subtitle">Seviklilaringizni xursand qilish uchun bir qadam qoldi</p>
+                <div class="order-buttons">
+                    <a href="tel:+998505020840" class="btn-order">
+                        <i class="fas fa-phone"></i>
+                        Qo'ng'iroq Qilish
+                    </a>
+                    <a href="https://t.me/Muhiddinovna0840" target="_blank" class="btn-order telegram">
+                        <i class="fab fa-telegram"></i>
+                        Telegram Orqali
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-gift"></i>
+                        <span>Tabrik</span>
+                    </div>
+                    <p>Professional tabrik xizmati. Har bir lahzani unutilmas qiling.</p>
+                    <div class="social-links">
+                        <a href="https://t.me/Muhiddinovna0840" target="_blank" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Tezkor Havolalar</h4>
+                    <ul>
+                        <li><a href="#home">Bosh Sahifa</a></li>
+                        <li><a href="#services">Xizmatlar</a></li>
+                        <li><a href="#about">Biz Haqimizda</a></li>
+                        <li><a href="#order">Buyurtma</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Aloqa</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +998 50 502 08 40</li>
+                        <li><i class="fab fa-telegram"></i> @Muhiddinovna0840</li>
+                        <li><i class="fas fa-clock"></i> 24/7 Xizmat</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Tabrik Xizmati. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('login')">&times;</span>
+            <h2>Kirish</h2>
+            <form class="auth-form">
+                <div class="form-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" placeholder="Foydalanuvchi nomi">
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Parol">
+                </div>
+                <button type="submit" class="btn-primary btn-full">Kirish</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('register')">&times;</span>
+            <h2>Ro'yxatdan O'tish</h2>
+            <form class="auth-form">
+                <div class="form-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" placeholder="Ism">
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-phone"></i>
+                    <input type="tel" placeholder="Telefon raqam">
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Parol">
+                </div>
+                <button type="submit" class="btn-primary btn-full">Ro'yxatdan O'tish</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
